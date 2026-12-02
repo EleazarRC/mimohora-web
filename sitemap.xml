@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://mimohora.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <!--
+    Las páginas legales NO van al mapa mientras sean borrador (estado.js: BORRADOR = true, con noindex).
+    El día que la gestoría dé el visto bueno y BORRADOR pase a false, quita este comentario
+    (deja solo las <url> de abajo) y pon la fecha de ese día en <lastmod>. LEEME, «Borrador legal y autoalta».
+  <url><loc>https://mimohora.com/condiciones.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://mimohora.com/cancelacion-y-reembolsos.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://mimohora.com/contacto.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://mimohora.com/aviso-legal.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://mimohora.com/privacidad.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  <url><loc>https://mimohora.com/cookies.html</loc><lastmod>AAAA-MM-DD</lastmod></url>
+  -->
+</urlset>
